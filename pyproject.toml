@@ -2,9 +2,9 @@
 name = "sentiment"
 version = "1.0.0"
 description = "Sentiment classification from scratch: tokenizer, sparse features, Naive Bayes and logistic regression in NumPy"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = { text = "MIT" }
-dependencies = ["numpy>=1.26"]
+dependencies = ["numpy>=2.0"]
 
 [project.optional-dependencies]
 charts = ["matplotlib>=3.8"]
